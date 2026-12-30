@@ -1,0 +1,6 @@
+[machine]
+imem = 65536
+dmem = 65536
+imem_base = 0x80000000
+dmem_base = 0x20000000
+reset = 0x80000000
